@@ -6,6 +6,7 @@ Personal Homebrew tap for [HAOGRE](https://github.com/HAOGRE)'s apps.
 
 ```bash
 brew tap haogre/tap
+brew trust haogre/tap   # one-time: newer Homebrew requires trusting third-party taps
 brew install --cask claude-token-monitor-bar
 ```
 
