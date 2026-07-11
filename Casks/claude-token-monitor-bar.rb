@@ -1,6 +1,6 @@
 cask "claude-token-monitor-bar" do
-  version "1.3.1"
-  sha256 "7bfa66dc0a975ac59e2fa474ba24fd4d0b1a726d2f3ac8454c29fc10355f9647"
+  version "1.4.0"
+  sha256 "4d88e834439f2f39d91f4d4d4528fc01371d3cf9c025fa770e40d6bdb9eb00f0"
 
   url "https://github.com/HAOGRE/ClaudeTokenMonitorBar-macOS/releases/download/v#{version}/ClaudeTokenMonitorBar-v#{version}.dmg"
   name "ClaudeTokenMonitorBar"
